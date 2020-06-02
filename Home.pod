@@ -31,9 +31,9 @@ Simple API to get Address by providing IP Address or DNS Name
 
 This is powered by Maxminds Geolite2 a opensource database Have a question about this API?Ask the API Provider.
 
-Geo Location API II.
+## head1 Geo Location API II.
 
-IP Geo Location Overview
+## head1 IP Geo Location Overview
 
 IP geo location API gives detailed information about IP location of your visitors. Data includes information about country, city, latitude and longitude, timezone, asn, currency and some security data. API supports IPv4 and IPv6 IP addresses. Response formats: json and xml.
 
@@ -57,3 +57,24 @@ Then I get a full simplified briefing containg
         Confirmed: 15750
         Death: 265
 
+Credits
+
+    PROJECT MEMERS
+        ANTHONY VILLEGAS
+        JESUS GARZA
+        JIBRI JOHNSON
+        LEONARD AIGBOKHAEVBO
+
+License
+
+NO LICENSE NEEDED
+Badges
+
+budget for this project is projected to $0 required for product release
+Contributing
+
+ALL TEAM MEMBERS HAVE COMPLETE UNDERSTANDING OF WHAT NEEDS TO BE DONE FOR THIS PROJECT THERE WILL BE NO THIRD PARTY TEAM CONTRIBUTING TO THIS PROJECT AT THIS MOMENT.
+Tests
+
+Majorly, all tests will be happen during build, using console.log and feeding info into web app as user would.
+there will be no large or outside scale test before release.  web app QA will be done among the team to ensure functiona
